@@ -49,7 +49,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 57 repos · 198 merged contributions: 196 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 58 repos · 199 merged contributions: 197 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -88,6 +88,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/microsoft/agent-framework"><img alt="agent-framework · 1 merged PR" src="https://img.shields.io/badge/agent--framework-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/agentproto/ts"><img alt="ts · 1 credited" src="https://img.shields.io/badge/ts-1_credited-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/ai-dynamo/dynamo"><img alt="dynamo · 1 merged PR" src="https://img.shields.io/badge/dynamo-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/qdrant/fastembed"><img alt="fastembed · 1 merged PR" src="https://img.shields.io/badge/fastembed-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/msgspec/msgspec"><img alt="msgspec · 1 merged PR" src="https://img.shields.io/badge/msgspec-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/agronholm/anyio"><img alt="anyio · 1 merged PR" src="https://img.shields.io/badge/anyio-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/fsspec/gcsfs"><img alt="gcsfs · 1 merged PR" src="https://img.shields.io/badge/gcsfs-1_merged-181717?logo=github&logoColor=white"></a>
@@ -128,7 +129,7 @@ I made Gemini VALIDATED mode filter declarations down to the allowed list on tra
 I made a required tool choice that filters down to nothing callable fail with a clear 400, instead of a silent plain-text 200 the caller never asked for. [merged in yetone/magpie#169 →](https://github.com/yetone/magpie/pull/169) · Sep 2026
 
 <details>
-<summary><b>every merged fix, in words</b> · the other 55 repos, plus the full magpie history</summary>
+<summary><b>every merged fix, in words</b> · the other 56 repos, plus the full magpie history</summary>
 
 **[rea](https://github.com/morluto/rea)** · reverse engineer anything with agents, from app behavior down to native binaries
 
@@ -529,6 +530,10 @@ I stopped `import click_repl` from crashing when stdin is unavailable (`sys.stdi
 **[models-web-app](https://github.com/kserve/models-web-app)** · KServe UI
 
 I stopped an old SSE watcher from delivering callbacks to reconnected clients or overwriting their replay snapshot, by checking watcher generations before recording and sending events. [merged in kserve/models-web-app#206 →](https://github.com/kserve/models-web-app/pull/206) · Oct 2026
+
+**[fastembed](https://github.com/qdrant/fastembed)** · fast, accurate, lightweight Python library for state of the art embeddings
+
+I reduced IF-SPLADE document pooling's peak memory by applying the attention mask in place, avoiding the large float64 temporary from multiplying token logits by an integer mask. [merged in qdrant/fastembed#893 →](https://github.com/qdrant/fastembed/pull/893) · Nov 2026
 
 <details>
 <summary><b>more magpie fixes</b> · the other twenty-four merged PRs</summary>
