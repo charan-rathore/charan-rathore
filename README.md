@@ -49,7 +49,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 59 repos · 200 merged contributions: 198 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 59 repos · 201 merged contributions: 199 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -68,7 +68,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/py-pdf/pypdf"><img alt="pypdf · 4 merged PRs" src="https://img.shields.io/badge/pypdf-4_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/fsspec/filesystem_spec"><img alt="filesystem_spec · 5 merged PRs" src="https://img.shields.io/badge/filesystem__spec-5_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/nitrojs/nitro"><img alt="nitro · 3 merged PRs" src="https://img.shields.io/badge/nitro-3_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/kedro-org/kedro"><img alt="kedro · 3 merged PRs" src="https://img.shields.io/badge/kedro-3_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kedro-org/kedro"><img alt="kedro · 4 merged PRs" src="https://img.shields.io/badge/kedro-4_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/storytold/pdfcraft"><img alt="pdfcraft · 3 merged PRs" src="https://img.shields.io/badge/pdfcraft-3_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/pydantic/pydantic-extra-types"><img alt="pydantic-extra-types · 3 merged PRs" src="https://img.shields.io/badge/pydantic--extra--types-3_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/NousResearch/hermes-agent"><img alt="hermes-agent · 1 merged + 1 credited" src="https://img.shields.io/badge/hermes--agent-1_merged_%2B_1_credited-181717?logo=github&logoColor=white"></a>
@@ -321,6 +321,8 @@ I stopped the Cloudflare preset from answering a missing public asset with a 404
 I fixed the Vercel preset ignoring a `redirect: false` rule without headers, so those paths no longer get pulled into broader redirects in the build output. [merged in nitrojs/nitro#4728 →](https://github.com/nitrojs/nitro/pull/4728) · Oct 2026
 
 **[kedro](https://github.com/kedro-org/kedro)** · a toolbox for production-ready data science
+
+I moved dev tools in newly generated projects from a `[dev]` extra to a PEP 735 dependency group, installed with `uv sync` or `pip install . --group dev`, and migrate an older starter's extra into the group at project creation. [merged in kedro-org/kedro#5815 →](https://github.com/kedro-org/kedro/pull/5815) · Nov 2026
 
 I fixed unnamed pipeline nodes built from callable objects failing with AttributeError, so a callable without `__name__` now gets its class name, including under `functools.partial`. [merged in kedro-org/kedro#5797 →](https://github.com/kedro-org/kedro/pull/5797) · Oct 2026
 
