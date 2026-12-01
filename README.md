@@ -49,13 +49,13 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 59 repos · 201 merged contributions: 199 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 59 repos · 202 merged contributions: 200 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/OpenDots"><img alt="OpenDots · 15 merged PRs" src="https://img.shields.io/badge/OpenDots-15_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/react-hook-form/react-hook-form"><img alt="react-hook-form · 14 merged PRs" src="https://img.shields.io/badge/react--hook--form-14_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/urwid/urwid"><img alt="urwid · 13 merged PRs" src="https://img.shields.io/badge/urwid-13_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/urwid/urwid"><img alt="urwid · 14 merged PRs" src="https://img.shields.io/badge/urwid-14_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/scalar/scalar"><img alt="scalar · 12 merged PRs" src="https://img.shields.io/badge/scalar-12_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/recharts/recharts"><img alt="recharts · 11 merged PRs" src="https://img.shields.io/badge/recharts-11_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/kivy/kivy"><img alt="kivy · 8 merged PRs" src="https://img.shields.io/badge/kivy-8_merged-181717?logo=github&logoColor=white"></a>
@@ -445,6 +445,8 @@ I made msgspec propagate an error raised while looking up `ClassVar` on the `typ
 I fixed CalDAV pushes to Radicale failing with a 412 and the task getting stuck as a conflict, by sending the stored ETag as a properly quoted entity-tag in `If-Match`. [merged in chrisvel/tududi#1779 →](https://github.com/chrisvel/tududi/pull/1779) · Oct 2026
 
 **[urwid](https://github.com/urwid/urwid)** · console user interface library for Python
+
+I made `BarGraph` and `GraphVScale` invalidate their cached canvas when segment attributes or the scale change after a render, so re-rendering at the same size no longer shows the stale graph. [merged in urwid/urwid#1775 →](https://github.com/urwid/urwid/pull/1775) · Dec 2026
 
 I stopped `ListBox` from rendering the same items repeatedly when a short list sits on a wrapping walker, by tracking visited positions so each fill pass stops at one it has already seen. [merged in urwid/urwid#1381 →](https://github.com/urwid/urwid/pull/1381) · Oct 2026
 
