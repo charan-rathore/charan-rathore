@@ -49,7 +49,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 59 repos · 202 merged contributions: 200 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 60 repos · 203 merged contributions: 201 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -111,6 +111,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/mcp-use/mcp-use"><img alt="mcp-use · 1 merged PR" src="https://img.shields.io/badge/mcp--use-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/awlevin/typesafe-computer-use"><img alt="typesafe-computer-use · 1 merged PR" src="https://img.shields.io/badge/typesafe--computer--use-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/agno-agi/agno"><img alt="agno · 1 merged PR" src="https://img.shields.io/badge/agno-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/joblib/joblib"><img alt="joblib · 1 merged PR" src="https://img.shields.io/badge/joblib-1_merged-181717?logo=github&logoColor=white"></a>
 </p>
 
 [See my merged PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3Acharan-rathore+is%3Amerged+-user%3Acharan-rathore) · external repos only
@@ -543,6 +544,10 @@ I reduced IF-SPLADE document pooling's peak memory by applying the attention mas
 **[chokidar](https://github.com/paulmillr/chokidar)** · minimal and efficient cross-platform file watching library
 
 I documented why a write made through a Linux hard link outside the watched directory can slip past native per-directory watching, and that the polling backend still catches it through the file's size and modification time. [merged in paulmillr/chokidar#1514 →](https://github.com/paulmillr/chokidar/pull/1514) · Nov 2026
+
+**[joblib](https://github.com/joblib/joblib)** · computing with Python functions
+
+I kept a failed `Parallel` call's prefetched batches from leaking into the next call on the same instance, by creating the batch queue when each call starts; six regression cases run on a real threading backend across list, ordered and unordered generator output, with and without a managed backend. [merged in joblib/joblib#1967 →](https://github.com/joblib/joblib/pull/1967) · Dec 2026
 
 <details>
 <summary><b>more magpie fixes</b> · the other twenty-four merged PRs</summary>
