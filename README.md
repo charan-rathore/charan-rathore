@@ -16,6 +16,12 @@ I work as an Analyst at MiQ across MENA markets. This is the systems work I buil
 
 ## systems I'm building
 
+### Scout — national finalist at the Scale R × Whisper Hackathon
+
+Scout turns a spoken request into a traceable research run. The browser shows the plan, source evidence, and exportable brief so you can inspect what happened along the way.
+
+[Explore Scout](https://github.com/charan-rathore/scout)
+
 ### Voice Memory
 
 **Changing records. Checkable answers.**
