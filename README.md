@@ -55,7 +55,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 60 repos · 203 merged contributions: 201 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 61 repos · 204 merged contributions: 202 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -118,6 +118,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/awlevin/typesafe-computer-use"><img alt="typesafe-computer-use · 1 merged PR" src="https://img.shields.io/badge/typesafe--computer--use-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/agno-agi/agno"><img alt="agno · 1 merged PR" src="https://img.shields.io/badge/agno-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/joblib/joblib"><img alt="joblib · 1 merged PR" src="https://img.shields.io/badge/joblib-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/mlc-ai/xgrammar"><img alt="xgrammar · 1 merged PR" src="https://img.shields.io/badge/xgrammar-1_merged-181717?logo=github&logoColor=white"></a>
 </p>
 
 [See my merged PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3Acharan-rathore+is%3Amerged+-user%3Acharan-rathore) · external repos only
@@ -137,7 +138,7 @@ I made Gemini VALIDATED mode filter declarations down to the allowed list on tra
 I made a required tool choice that filters down to nothing callable fail with a clear 400, instead of a silent plain-text 200 the caller never asked for. [merged in yetone/magpie#169 →](https://github.com/yetone/magpie/pull/169) · Sep 2026
 
 <details>
-<summary><b>every merged fix, in words</b> · the other 58 repos, plus the full magpie history</summary>
+<summary><b>every merged fix, in words</b> · the other 59 repos, plus the full magpie history</summary>
 
 **[rea](https://github.com/morluto/rea)** · reverse engineer anything with agents, from app behavior down to native binaries
 
@@ -554,6 +555,10 @@ I documented why a write made through a Linux hard link outside the watched dire
 **[joblib](https://github.com/joblib/joblib)** · computing with Python functions
 
 I kept a failed `Parallel` call's prefetched batches from leaking into the next call on the same instance, by creating the batch queue when each call starts; six regression cases run on a real threading backend across list, ordered and unordered generator output, with and without a managed backend. [merged in joblib/joblib#1967 →](https://github.com/joblib/joblib/pull/1967) · Dec 2026
+
+**[xgrammar](https://github.com/mlc-ai/xgrammar)** · fast, flexible and portable structured generation
+
+I made numeric bounds on typeless JSON schemas actually constrain numbers: `{"minimum": 2}` accepted any value through the `Any` fallback, which now parses the bound with the existing number-range machinery while strings, arrays and other non-numbers stay allowed, and a contradictory range drops only the number alternative. [merged in mlc-ai/xgrammar#1101 →](https://github.com/mlc-ai/xgrammar/pull/1101) · Dec 2026
 
 <details>
 <summary><b>more magpie fixes</b> · the other twenty-four merged PRs</summary>
