@@ -55,7 +55,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 61 repos · 204 merged contributions: 202 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 61 repos · 205 merged contributions: 203 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -98,7 +98,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/qdrant/fastembed"><img alt="fastembed · 1 merged PR" src="https://img.shields.io/badge/fastembed-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/msgspec/msgspec"><img alt="msgspec · 1 merged PR" src="https://img.shields.io/badge/msgspec-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/agronholm/anyio"><img alt="anyio · 1 merged PR" src="https://img.shields.io/badge/anyio-1_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/fsspec/gcsfs"><img alt="gcsfs · 1 merged PR" src="https://img.shields.io/badge/gcsfs-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/fsspec/gcsfs"><img alt="gcsfs · 2 merged PRs" src="https://img.shields.io/badge/gcsfs-2_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/pylint-dev/astroid"><img alt="astroid · 1 merged PR" src="https://img.shields.io/badge/astroid-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/davidhalter/jedi"><img alt="jedi · 1 merged PR" src="https://img.shields.io/badge/jedi-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/simplejson/simplejson"><img alt="simplejson · 1 merged PR" src="https://img.shields.io/badge/simplejson-1_merged-181717?logo=github&logoColor=white"></a>
@@ -513,6 +513,8 @@ I gave the browser loop the visible text it was missing, so Jev can see a price 
 I taught astroid to infer `values += (1, 2)` on a list, so augmented concatenation with a tuple infers a list instead of `Uninferable`. [merged in pylint-dev/astroid#3357 →](https://github.com/pylint-dev/astroid/pull/3357) · Oct 2026
 
 **[gcsfs](https://github.com/fsspec/gcsfs)** · Pythonic filesystem interface for Google Cloud Storage
+
+I kept a token cache with no entry for the requested project and access level from silently leaving the client unauthenticated: the cache connector now raises on a missing key, so credential discovery continues to the cloud metadata server or anonymous access, and explicit `token="cache"` reports the unmatched cache. [merged in fsspec/gcsfs#1136 →](https://github.com/fsspec/gcsfs/pull/1136) · Dec 2026
 
 I made size-integrity mismatches raise `ChecksumError` instead of relying on assertions, so `consistency="size"` still checks for corrupt transfers under `python -O`. [merged in fsspec/gcsfs#1107 →](https://github.com/fsspec/gcsfs/pull/1107) · Oct 2026
 
