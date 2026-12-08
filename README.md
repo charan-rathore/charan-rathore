@@ -55,7 +55,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 61 repos · 205 merged contributions: 203 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 62 repos · 206 merged contributions: 204 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -119,6 +119,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/agno-agi/agno"><img alt="agno · 1 merged PR" src="https://img.shields.io/badge/agno-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/joblib/joblib"><img alt="joblib · 1 merged PR" src="https://img.shields.io/badge/joblib-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/mlc-ai/xgrammar"><img alt="xgrammar · 1 merged PR" src="https://img.shields.io/badge/xgrammar-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/saltstack/salt"><img alt="salt · 1 merged PR" src="https://img.shields.io/badge/salt-1_merged-181717?logo=github&logoColor=white"></a>
 </p>
 
 [See my merged PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3Acharan-rathore+is%3Amerged+-user%3Acharan-rathore) · external repos only
@@ -138,7 +139,7 @@ I made Gemini VALIDATED mode filter declarations down to the allowed list on tra
 I made a required tool choice that filters down to nothing callable fail with a clear 400, instead of a silent plain-text 200 the caller never asked for. [merged in yetone/magpie#169 →](https://github.com/yetone/magpie/pull/169) · Sep 2026
 
 <details>
-<summary><b>every merged fix, in words</b> · the other 59 repos, plus the full magpie history</summary>
+<summary><b>every merged fix, in words</b> · the other 60 repos, plus the full magpie history</summary>
 
 **[rea](https://github.com/morluto/rea)** · reverse engineer anything with agents, from app behavior down to native binaries
 
@@ -561,6 +562,10 @@ I kept a failed `Parallel` call's prefetched batches from leaking into the next 
 **[xgrammar](https://github.com/mlc-ai/xgrammar)** · fast, flexible and portable structured generation
 
 I made numeric bounds on typeless JSON schemas actually constrain numbers: `{"minimum": 2}` accepted any value through the `Any` fallback, which now parses the bound with the existing number-range machinery while strings, arrays and other non-numbers stay allowed, and a contradictory range drops only the number alternative. [merged in mlc-ai/xgrammar#1101 →](https://github.com/mlc-ai/xgrammar/pull/1101) · Dec 2026
+
+**[salt](https://github.com/saltstack/salt)** · software to automate the management and configuration of infrastructure and applications at scale
+
+I bounded the master event-bus publish with a configurable `event_publish_timeout` (default 60s): a wedged stream write now raises `TimeoutError` to the caller instead of blocking the calling MWorker forever, on both the sync and async publish paths. [merged in saltstack/salt#70461 →](https://github.com/saltstack/salt/pull/70461) · Dec 2026
 
 <details>
 <summary><b>more magpie fixes</b> · the other twenty-four merged PRs</summary>
