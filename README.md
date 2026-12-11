@@ -16,7 +16,7 @@ I work as an Analyst at MiQ across MENA markets. This is the systems work I buil
 
 ## systems I'm building
 
-### Scout — national finalist at the Scale R × Whisper Hackathon
+### Scout, national finalist at the Scaler × Wispr Flow hackathon
 
 Scout turns a spoken request into a traceable research run. The browser shows the plan, source evidence, and exportable brief so you can inspect what happened along the way.
 
@@ -55,13 +55,13 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 62 repos · 206 merged contributions: 204 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 62 repos · 210 merged contributions: 208 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/OpenDots"><img alt="OpenDots · 15 merged PRs" src="https://img.shields.io/badge/OpenDots-15_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/react-hook-form/react-hook-form"><img alt="react-hook-form · 14 merged PRs" src="https://img.shields.io/badge/react--hook--form-14_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/urwid/urwid"><img alt="urwid · 14 merged PRs" src="https://img.shields.io/badge/urwid-14_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/urwid/urwid"><img alt="urwid · 15 merged PRs" src="https://img.shields.io/badge/urwid-15_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/scalar/scalar"><img alt="scalar · 12 merged PRs" src="https://img.shields.io/badge/scalar-12_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/recharts/recharts"><img alt="recharts · 11 merged PRs" src="https://img.shields.io/badge/recharts-11_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/kivy/kivy"><img alt="kivy · 8 merged PRs" src="https://img.shields.io/badge/kivy-8_merged-181717?logo=github&logoColor=white"></a>
@@ -69,7 +69,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/CopilotKit/openfuse"><img alt="openfuse · 7 merged PRs" src="https://img.shields.io/badge/openfuse-7_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/rjsf-team/react-jsonschema-form"><img alt="react-jsonschema-form · 6 merged PRs" src="https://img.shields.io/badge/react--jsonschema--form-6_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/locustio/locust"><img alt="locust · 5 merged PRs" src="https://img.shields.io/badge/locust-5_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/strands-agents/harness-sdk"><img alt="harness-sdk · 5 merged PRs" src="https://img.shields.io/badge/harness--sdk-5_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/strands-agents/harness-sdk"><img alt="harness-sdk · 6 merged PRs" src="https://img.shields.io/badge/harness--sdk-6_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/tinyhumansai/opencompany"><img alt="opencompany · 5 merged PRs" src="https://img.shields.io/badge/opencompany-5_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/py-pdf/pypdf"><img alt="pypdf · 4 merged PRs" src="https://img.shields.io/badge/pypdf-4_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/fsspec/filesystem_spec"><img alt="filesystem_spec · 5 merged PRs" src="https://img.shields.io/badge/filesystem__spec-5_merged-181717?logo=github&logoColor=white"></a>
@@ -88,10 +88,10 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/mobxjs/mobx"><img alt="mobx · 1 merged PR" src="https://img.shields.io/badge/mobx-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/pmndrs/react-spring"><img alt="react-spring · 1 merged PR" src="https://img.shields.io/badge/react--spring-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/alibaba/hooks"><img alt="hooks · 1 merged PR" src="https://img.shields.io/badge/hooks-1_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/necolas/react-native-web"><img alt="react-native-web · 1 merged PR" src="https://img.shields.io/badge/react--native--web-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/react/react-native-web"><img alt="react-native-web · 1 merged PR" src="https://img.shields.io/badge/react--native--web-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/petyosi/react-virtuoso"><img alt="react-virtuoso · 1 merged PR" src="https://img.shields.io/badge/react--virtuoso-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/paulmillr/chokidar"><img alt="chokidar · 1 merged PR" src="https://img.shields.io/badge/chokidar-1_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/kserve/kserve"><img alt="kserve · 1 merged PR" src="https://img.shields.io/badge/kserve-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kserve/kserve"><img alt="kserve · 2 merged PRs" src="https://img.shields.io/badge/kserve-2_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/microsoft/agent-framework"><img alt="agent-framework · 1 merged PR" src="https://img.shields.io/badge/agent--framework-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/agentproto/ts"><img alt="ts · 1 credited" src="https://img.shields.io/badge/ts-1_credited-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/ai-dynamo/dynamo"><img alt="dynamo · 1 merged PR" src="https://img.shields.io/badge/dynamo-1_merged-181717?logo=github&logoColor=white"></a>
@@ -120,9 +120,10 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/joblib/joblib"><img alt="joblib · 1 merged PR" src="https://img.shields.io/badge/joblib-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/mlc-ai/xgrammar"><img alt="xgrammar · 1 merged PR" src="https://img.shields.io/badge/xgrammar-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/saltstack/salt"><img alt="salt · 1 merged PR" src="https://img.shields.io/badge/salt-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/nolimits4web/swiper"><img alt="swiper · 1 merged PR" src="https://img.shields.io/badge/swiper-1_merged-181717?logo=github&logoColor=white"></a>
 </p>
 
-[See my merged PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3Acharan-rathore+is%3Amerged+-user%3Acharan-rathore) · external repos only
+[See my merged PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3Acharan-rathore+is%3Amerged+-user%3Acharan-rathore) · external repos only, collaborative projects excluded
 
 **[hermes-agent](https://github.com/NousResearch/hermes-agent)** · the agent that grows with you
 
@@ -139,7 +140,7 @@ I made Gemini VALIDATED mode filter declarations down to the allowed list on tra
 I made a required tool choice that filters down to nothing callable fail with a clear 400, instead of a silent plain-text 200 the caller never asked for. [merged in yetone/magpie#169 →](https://github.com/yetone/magpie/pull/169) · Sep 2026
 
 <details>
-<summary><b>every merged fix, in words</b> · the other 60 repos, plus the full magpie history</summary>
+<summary><b>every merged fix, in words</b> · the other 61 repos, plus the full magpie history</summary>
 
 **[rea](https://github.com/morluto/rea)** · reverse engineer anything with agents, from app behavior down to native binaries
 
@@ -223,7 +224,7 @@ I kept grapheme clusters together when `Text` wraps or truncates, so supported r
 
 I made `Text` retain the last fitting prefix during `maxLines` truncation, so a fitting prefix plus an ellipsis no longer falls back to the original overflowing text when the search reaches its final candidate. [merged in recharts/recharts#8153 →](https://github.com/recharts/recharts/pull/8153) · Nov 2026
 
-**[react-native-web](https://github.com/necolas/react-native-web)** · Cross-platform React UI packages
+**[react-native-web](https://github.com/react/react-native-web)** · Cross-platform React UI packages
 
 I fixed two guards in `StyleSheet/preprocess` that used the comma operator, so `options.shadow` and `options.textShadow` were evaluated and thrown away: the `shadow*` to `boxShadow` and `textShadow*` conversions now stay off when the caller asked for no shadow. [merged in necolas/react-native-web#2915 →](https://github.com/necolas/react-native-web/pull/2915) · Oct 2026
 
@@ -655,7 +656,7 @@ The live browser lab exposes issue ingestion, cited retrieval traces and a lexic
 
 Graph-first vector retrieval with weighted shortest-path ranking is now in main ([PR #9](https://github.com/charan-rathore/IntelliRAG/pull/9)).
 
-[try the live lab →](https://intellirag-live-own-track.vercel.app/) · [read the measured audit →](https://github.com/charan-rathore/IntelliRAG/blob/main/audit/REPORT.md)
+[try the live lab →](https://intellirag-live-own-track.vercel.app/) · [read the measured audit →](https://github.com/charan-rathore/IntelliRAG/blob/main/docs/audit/REPORT.md)
 
 **[memoRABLE](https://github.com/charan-rathore/memoRABLE)**  
 *What if documents became memory?*
