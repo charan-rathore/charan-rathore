@@ -55,7 +55,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 62 repos · 212 merged contributions: 210 merged PRs + 2 credited contributions merged through other PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 62 repos · 210 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -77,7 +77,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/kedro-org/kedro"><img alt="kedro · 4 merged PRs" src="https://img.shields.io/badge/kedro-4_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/storytold/pdfcraft"><img alt="pdfcraft · 3 merged PRs" src="https://img.shields.io/badge/pdfcraft-3_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/pydantic/pydantic-extra-types"><img alt="pydantic-extra-types · 3 merged PRs" src="https://img.shields.io/badge/pydantic--extra--types-3_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/NousResearch/hermes-agent"><img alt="hermes-agent · 1 merged + 1 credited" src="https://img.shields.io/badge/hermes--agent-1_merged_%2B_1_credited-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/NousResearch/hermes-agent"><img alt="hermes-agent · 1 merged + 6 credited" src="https://img.shields.io/badge/hermes--agent-1_merged_%2B_6_credited-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/sveltejs/kit"><img alt="kit · 2 merged PRs" src="https://img.shields.io/badge/kit-2_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/semantica-agi/semantica"><img alt="semantica · 2 merged PRs" src="https://img.shields.io/badge/semantica-2_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/thebjorn/pydeps"><img alt="pydeps · 2 merged PRs" src="https://img.shields.io/badge/pydeps-2_merged-181717?logo=github&logoColor=white"></a>
@@ -639,6 +639,10 @@ I made unanswered user text survive the next turn's persist override; after my P
 I kept clarify and connection cards open for /btw side tasks; the maintainer's expanded take (/bg too, plus an attachment guard) carried two of my commits to main and co-credited me on his. [merged via NousResearch/hermes-agent#127051 →](https://github.com/NousResearch/hermes-agent/pull/127051) · Sep 2026
 
 I made scaffold generation read the vendored AIP specs instead of the sibling checkout; another contributor's PR carried the approach to main, crediting it in the description. [merged via agentproto/ts#1622 →](https://github.com/agentproto/ts/pull/1622) · Sep 2026
+
+I made a dependency-evicted plugin leave `plugins.enabled` with a note on how to re-enable it, kept alias discovery from swallowing errors other than import and IO failures, and had eviction scan the plugin tree once rather than once per evicted plugin; the maintainer carried my three commits into his own update-disabled-plugins PR. [landed via NousResearch/hermes-agent#144257 →](https://github.com/NousResearch/hermes-agent/pull/144257) · Oct 2026
+
+I made markdown table rows split only on unescaped pipes outside matched inline-code spans, so a pipe inside backticks or behind a backslash stays in its cell instead of starting a new column; the maintainer carried the commit into his Telegram formatting PR. [landed via NousResearch/hermes-agent#150997 →](https://github.com/NousResearch/hermes-agent/pull/150997) · Nov 2026
 
 ---
 
