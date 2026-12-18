@@ -55,7 +55,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 62 repos · 210 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 63 repos · 212 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -64,7 +64,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/urwid/urwid"><img alt="urwid · 16 merged PRs" src="https://img.shields.io/badge/urwid-16_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/scalar/scalar"><img alt="scalar · 12 merged PRs" src="https://img.shields.io/badge/scalar-12_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/recharts/recharts"><img alt="recharts · 11 merged PRs" src="https://img.shields.io/badge/recharts-11_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/kivy/kivy"><img alt="kivy · 8 merged PRs" src="https://img.shields.io/badge/kivy-8_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kivy/kivy"><img alt="kivy · 9 merged PRs" src="https://img.shields.io/badge/kivy-9_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/OpenBot"><img alt="OpenBot · 7 merged PRs" src="https://img.shields.io/badge/OpenBot-7_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/openfuse"><img alt="openfuse · 7 merged PRs" src="https://img.shields.io/badge/openfuse-7_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/rjsf-team/react-jsonschema-form"><img alt="react-jsonschema-form · 6 merged PRs" src="https://img.shields.io/badge/react--jsonschema--form-6_merged-181717?logo=github&logoColor=white"></a>
@@ -89,6 +89,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/pmndrs/react-spring"><img alt="react-spring · 1 merged PR" src="https://img.shields.io/badge/react--spring-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/alibaba/hooks"><img alt="hooks · 1 merged PR" src="https://img.shields.io/badge/hooks-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/react/react-native-web"><img alt="react-native-web · 1 merged PR" src="https://img.shields.io/badge/react--native--web-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/react/react-native"><img alt="react-native · 1 merged PR" src="https://img.shields.io/badge/react--native-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/petyosi/react-virtuoso"><img alt="react-virtuoso · 1 merged PR" src="https://img.shields.io/badge/react--virtuoso-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/paulmillr/chokidar"><img alt="chokidar · 1 merged PR" src="https://img.shields.io/badge/chokidar-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/kserve/kserve"><img alt="kserve · 2 merged PRs" src="https://img.shields.io/badge/kserve-2_merged-181717?logo=github&logoColor=white"></a>
@@ -140,7 +141,7 @@ I made Gemini VALIDATED mode filter declarations down to the allowed list on tra
 I made a required tool choice that filters down to nothing callable fail with a clear 400, instead of a silent plain-text 200 the caller never asked for. [merged in yetone/magpie#169 →](https://github.com/yetone/magpie/pull/169) · Sep 2026
 
 <details>
-<summary><b>every merged fix, in words</b> · the other 61 repos, plus the full magpie history</summary>
+<summary><b>every merged fix, in words</b> · the other 62 repos, plus the full magpie history</summary>
 
 **[rea](https://github.com/morluto/rea)** · reverse engineer anything with agents, from app behavior down to native binaries
 
@@ -228,6 +229,10 @@ I made `Text` retain the last fitting prefix during `maxLines` truncation, so a 
 
 I fixed two guards in `StyleSheet/preprocess` that used the comma operator, so `options.shadow` and `options.textShadow` were evaluated and thrown away: the `shadow*` to `boxShadow` and `textShadow*` conversions now stay off when the caller asked for no shadow. [merged in necolas/react-native-web#2915 →](https://github.com/necolas/react-native-web/pull/2915) · Oct 2026
 
+**[react-native](https://github.com/react/react-native)** · Cross-platform React UI framework
+
+I made ScrollView run the cleanup function a React 19 callback ref returns, instead of calling the callback with null on unmount or ref replacement. Object refs still clear on detach, and a callback that returns no cleanup keeps the legacy null call. [merged in react/react-native#60139 →](https://github.com/react/react-native/pull/60139) · Dec 2026
+
 **[kit](https://github.com/sveltejs/kit)** · Svelte's framework for building web apps
 
 I made the initial `afterNavigate` event use the hydrated route and params, so its destination includes the route ID and slug instead of stale navigation state. [merged in sveltejs/kit#17577 →](https://github.com/sveltejs/kit/pull/17577) · Oct 2026
@@ -247,6 +252,8 @@ I fixed rotation-invariant gesture matching treating every gesture as unrotated:
 I fixed a released `Recorder` still receiving keyboard input and staying retained by the window: `release()` tried to unbind the underlying methods instead of the partial callbacks bound at init, and skipped the keyboard event entirely. It now unbinds the exact mapping from bind time, and releasing twice stays safe. [merged in kivy/kivy#9424 →](https://github.com/kivy/kivy/pull/9424) · Oct 2026
 
 I stopped a per-entry cache timeout from leaking onto every entry stored after it in the same category: `Cache._purge_by_timeout` seeded the timeout once per category and let any entry's own timeout overwrite it for the rest of the sweep, so an entry with `timeout=10` expired later entries that never asked for one. The effective timeout now resets per entry. [merged in kivy/kivy#9433 →](https://github.com/kivy/kivy/pull/9433) · Oct 2026
+
+I fixed two delayed touch ups that ran in window coordinates and then hit-tested in a widget's own coordinates, so a held tap inside an offset Carousel or DragBehavior no longer loses the touch when the Clock delivers it late. [merged in kivy/kivy#9651 →](https://github.com/kivy/kivy/pull/9651) · Dec 2026
 
 I made `circumcircle` raise a descriptive `ValueError` for collinear or coincident points instead of crashing with a bare `ZeroDivisionError`, so callers can tell degenerate input apart from an internal arithmetic bug, and `minimum_bounding_circle` propagates the same error for all-collinear sets. [merged in kivy/kivy#9434 →](https://github.com/kivy/kivy/pull/9434) · Oct 2026
 
