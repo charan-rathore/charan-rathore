@@ -660,6 +660,12 @@ The live browser lab exposes issue ingestion, cited retrieval traces and a lexic
 
 Graph-first vector retrieval with weighted shortest-path ranking is now in main ([PR #9](https://github.com/charan-rathore/IntelliRAG/pull/9)).
 
+Recent correctness fixes:
+- Search stopped reading service and failure wording as meaningful, so a generic runbook no longer outranks the chunk that answers the question.
+- The answer cache stored a follow-up under its own words instead of the question searched; follow-ups missed their own cache and a new conversation could be served another question's answer.
+- Document chunks now carry the same embedding instruction as queries, so the two sides are comparable.
+- Embedding instructions follow the model, so nomic's prefixes are no longer applied to models that never use them.
+
 [try the live lab →](https://intellirag-live-own-track.vercel.app/) · [read the measured audit →](https://github.com/charan-rathore/IntelliRAG/blob/main/docs/audit/REPORT.md)
 
 **[memoRABLE](https://github.com/charan-rathore/memoRABLE)**  
