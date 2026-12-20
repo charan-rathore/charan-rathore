@@ -20,6 +20,8 @@ I work as an Analyst at MiQ across MENA markets. This is the systems work I buil
 
 Scout turns a spoken request into a traceable research run. The browser shows the plan, source evidence, and exportable brief so you can inspect what happened along the way.
 
+A typed search no longer spends a speech call until the button is pressed, and the wait panel names the first thing Scout found.
+
 [Explore Scout](https://github.com/charan-rathore/scout)
 
 ### Voice Memory
