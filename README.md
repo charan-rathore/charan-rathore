@@ -684,6 +684,10 @@ Recent correctness fixes:
 - The eval gate scored a mean of per-answer rates while printing a pooled count, so the number it gated on and the sentence it printed could disagree. It now gates on the pooled figure.
 - The quality gate counted a claim with no citation in the same numerator as a claim the sources contradicted, so a grounded answer without citation markers scored like an invented one. A missing citation is now a format gap, counted separately.
 - The API-existence gate stripped punctuation out of the packed text before looking for a named API, so the word nonempty satisfied onEmpty and "add all the items" satisfied addAll. It now matches the name as words.
+- A generated answer was labelled grounded without checking that it cited a retrieved passage; the label now requires a valid citation.
+- The refusal path only guarded positive questions, so a reworded question about something the source never names was answered from a neighbouring passage. Ambiguous questions now go through the same absent-subject check.
+- A provider outage surfaced as an empty result; the failure is now stated as an outage, and web search is capped per run.
+- A citation into a later code chunk resolved to the wrong line, because the offset was measured from the chunk's own start; it now resolves to the cited line.
 
 [try the live lab →](https://intellirag-live-own-track.vercel.app/) · [read the measured audit →](https://github.com/charan-rathore/IntelliRAG/blob/main/docs/audit/REPORT.md)
 
