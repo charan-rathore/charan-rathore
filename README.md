@@ -57,7 +57,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 63 repos · 214 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 63 repos · 215 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -66,7 +66,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/urwid/urwid"><img alt="urwid · 16 merged PRs" src="https://img.shields.io/badge/urwid-16_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/scalar/scalar"><img alt="scalar · 12 merged PRs" src="https://img.shields.io/badge/scalar-12_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/recharts/recharts"><img alt="recharts · 11 merged PRs" src="https://img.shields.io/badge/recharts-11_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/kivy/kivy"><img alt="kivy · 10 merged PRs" src="https://img.shields.io/badge/kivy-10_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kivy/kivy"><img alt="kivy · 11 merged PRs" src="https://img.shields.io/badge/kivy-11_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/OpenBot"><img alt="OpenBot · 7 merged PRs" src="https://img.shields.io/badge/OpenBot-7_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/openfuse"><img alt="openfuse · 7 merged PRs" src="https://img.shields.io/badge/openfuse-7_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/rjsf-team/react-jsonschema-form"><img alt="react-jsonschema-form · 6 merged PRs" src="https://img.shields.io/badge/react--jsonschema--form-6_merged-181717?logo=github&logoColor=white"></a>
@@ -258,6 +258,8 @@ I stopped a per-entry cache timeout from leaking onto every entry stored after i
 I fixed two delayed touch ups that ran in window coordinates and then hit-tested in a widget's own coordinates, so a held tap inside an offset Carousel or DragBehavior no longer loses the touch when the Clock delivers it late. [merged in kivy/kivy#9651 →](https://github.com/kivy/kivy/pull/9651) · Dec 2026
 
 I covered the Carousel release path the same way as the scroll timeout: a tap on a grabbed slide is replayed from the Clock after the parents put the touch back in window coordinates, so the lifted position is saved in the parent's coordinates on touch down and every coordinate is restored before the delayed release is dispatched. [merged in kivy/kivy#9414 →](https://github.com/kivy/kivy/pull/9414) · Dec 2026
+
+I kept each RecycleView index on the same widget when the layout is recomputed: scrolling and then resizing could move a visible row's widget to another data index and carry its view-local state with it. Real data changes still invalidate views and refresh their values. [merged in kivy/kivy#9412 →](https://github.com/kivy/kivy/pull/9412) · Dec 2026
 
 I made `circumcircle` raise a descriptive `ValueError` for collinear or coincident points instead of crashing with a bare `ZeroDivisionError`, so callers can tell degenerate input apart from an internal arithmetic bug, and `minimum_bounding_circle` propagates the same error for all-collinear sets. [merged in kivy/kivy#9434 →](https://github.com/kivy/kivy/pull/9434) · Oct 2026
 
