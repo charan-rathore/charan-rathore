@@ -1,18 +1,77 @@
-# Upstream contributions
+# Everything merged
 
 [Back to my profile](README.md)
 
-**Leaflet** · A throttled handler could call itself before the interval had elapsed. I fixed the reentrant path. [Merged change](https://github.com/Leaflet/Leaflet/pull/10614)
+If it isn't merged, it isn't here: 215 pull requests in 63 projects, plus 12 of my commits that maintainers carried to main inside six of their own.
 
-**React Virtuoso** · When a virtual list switches scroll containers, an old resize measurement can arrive after the switch. I cancelled those stale measurements. [Merged change](https://github.com/petyosi/react-virtuoso/pull/1579)
+<p>
+  <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/CopilotKit/OpenDots"><img alt="OpenDots · 15 merged PRs" src="https://img.shields.io/badge/OpenDots-15_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/react-hook-form/react-hook-form"><img alt="react-hook-form · 14 merged PRs" src="https://img.shields.io/badge/react--hook--form-14_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/urwid/urwid"><img alt="urwid · 16 merged PRs" src="https://img.shields.io/badge/urwid-16_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/scalar/scalar"><img alt="scalar · 12 merged PRs" src="https://img.shields.io/badge/scalar-12_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/recharts/recharts"><img alt="recharts · 11 merged PRs" src="https://img.shields.io/badge/recharts-11_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kivy/kivy"><img alt="kivy · 11 merged PRs" src="https://img.shields.io/badge/kivy-11_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/CopilotKit/OpenBot"><img alt="OpenBot · 7 merged PRs" src="https://img.shields.io/badge/OpenBot-7_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/CopilotKit/openfuse"><img alt="openfuse · 7 merged PRs" src="https://img.shields.io/badge/openfuse-7_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/rjsf-team/react-jsonschema-form"><img alt="react-jsonschema-form · 6 merged PRs" src="https://img.shields.io/badge/react--jsonschema--form-6_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/locustio/locust"><img alt="locust · 5 merged PRs" src="https://img.shields.io/badge/locust-5_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/strands-agents/harness-sdk"><img alt="harness-sdk · 7 merged PRs" src="https://img.shields.io/badge/harness--sdk-7_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/tinyhumansai/opencompany"><img alt="opencompany · 5 merged PRs" src="https://img.shields.io/badge/opencompany-5_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/py-pdf/pypdf"><img alt="pypdf · 4 merged PRs" src="https://img.shields.io/badge/pypdf-4_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/fsspec/filesystem_spec"><img alt="filesystem_spec · 5 merged PRs" src="https://img.shields.io/badge/filesystem__spec-5_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/nitrojs/nitro"><img alt="nitro · 3 merged PRs" src="https://img.shields.io/badge/nitro-3_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kedro-org/kedro"><img alt="kedro · 4 merged PRs" src="https://img.shields.io/badge/kedro-4_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/storytold/pdfcraft"><img alt="pdfcraft · 3 merged PRs" src="https://img.shields.io/badge/pdfcraft-3_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/pydantic/pydantic-extra-types"><img alt="pydantic-extra-types · 3 merged PRs" src="https://img.shields.io/badge/pydantic--extra--types-3_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/NousResearch/hermes-agent"><img alt="hermes-agent · 1 merged + 6 credited" src="https://img.shields.io/badge/hermes--agent-1_merged_%2B_6_credited-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/sveltejs/kit"><img alt="kit · 2 merged PRs" src="https://img.shields.io/badge/kit-2_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/semantica-agi/semantica"><img alt="semantica · 2 merged PRs" src="https://img.shields.io/badge/semantica-2_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/thebjorn/pydeps"><img alt="pydeps · 2 merged PRs" src="https://img.shields.io/badge/pydeps-2_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/vitejs/vite"><img alt="vite · 1 merged PR" src="https://img.shields.io/badge/vite-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/prettier/prettier"><img alt="prettier · 1 merged PR" src="https://img.shields.io/badge/prettier-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/pnpm/pnpm"><img alt="pnpm · 1 merged PR" src="https://img.shields.io/badge/pnpm-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/bvaughn/react-window"><img alt="react-window · 1 merged PR" src="https://img.shields.io/badge/react--window-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/mobxjs/mobx"><img alt="mobx · 1 merged PR" src="https://img.shields.io/badge/mobx-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/pmndrs/react-spring"><img alt="react-spring · 1 merged PR" src="https://img.shields.io/badge/react--spring-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/alibaba/hooks"><img alt="hooks · 1 merged PR" src="https://img.shields.io/badge/hooks-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/react/react-native-web"><img alt="react-native-web · 1 merged PR" src="https://img.shields.io/badge/react--native--web-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/react/react-native"><img alt="react-native · 1 merged PR" src="https://img.shields.io/badge/react--native-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/petyosi/react-virtuoso"><img alt="react-virtuoso · 1 merged PR" src="https://img.shields.io/badge/react--virtuoso-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/paulmillr/chokidar"><img alt="chokidar · 1 merged PR" src="https://img.shields.io/badge/chokidar-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kserve/kserve"><img alt="kserve · 2 merged PRs" src="https://img.shields.io/badge/kserve-2_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/microsoft/agent-framework"><img alt="agent-framework · 1 merged PR" src="https://img.shields.io/badge/agent--framework-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/agentproto/ts"><img alt="ts · 1 credited" src="https://img.shields.io/badge/ts-1_credited-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/ai-dynamo/dynamo"><img alt="dynamo · 1 merged PR" src="https://img.shields.io/badge/dynamo-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/qdrant/fastembed"><img alt="fastembed · 1 merged PR" src="https://img.shields.io/badge/fastembed-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/msgspec/msgspec"><img alt="msgspec · 1 merged PR" src="https://img.shields.io/badge/msgspec-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/agronholm/anyio"><img alt="anyio · 1 merged PR" src="https://img.shields.io/badge/anyio-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/fsspec/gcsfs"><img alt="gcsfs · 3 merged PRs" src="https://img.shields.io/badge/gcsfs-3_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/pylint-dev/astroid"><img alt="astroid · 1 merged PR" src="https://img.shields.io/badge/astroid-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/davidhalter/jedi"><img alt="jedi · 1 merged PR" src="https://img.shields.io/badge/jedi-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/simplejson/simplejson"><img alt="simplejson · 1 merged PR" src="https://img.shields.io/badge/simplejson-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/pydata/bottleneck"><img alt="bottleneck · 1 merged PR" src="https://img.shields.io/badge/bottleneck-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/click-contrib/click-repl"><img alt="click-repl · 1 merged PR" src="https://img.shields.io/badge/click--repl-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kserve/models-web-app"><img alt="models-web-app · 1 merged PR" src="https://img.shields.io/badge/models--web--app-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kornia/kornia"><img alt="kornia · 1 merged PR" src="https://img.shields.io/badge/kornia-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/cookiecutter/cookiecutter-django"><img alt="cookiecutter-django · 1 merged PR" src="https://img.shields.io/badge/cookiecutter--django-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/storytold/wordcraft"><img alt="wordcraft · 1 merged PR" src="https://img.shields.io/badge/wordcraft-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/genspark-ai/genoffice"><img alt="genoffice · 1 merged PR" src="https://img.shields.io/badge/genoffice-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/Droid-Deck/DroidDeck"><img alt="DroidDeck · 1 merged PR" src="https://img.shields.io/badge/DroidDeck-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/Leaflet/Leaflet"><img alt="Leaflet · 1 merged PR" src="https://img.shields.io/badge/Leaflet-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/Aseel012/kavynui"><img alt="kavynui · 1 merged PR" src="https://img.shields.io/badge/kavynui-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/chrisvel/tududi"><img alt="tududi · 1 merged PR" src="https://img.shields.io/badge/tududi-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/morluto/rea"><img alt="rea · 1 merged PR" src="https://img.shields.io/badge/rea-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/mcp-use/mcp-use"><img alt="mcp-use · 1 merged PR" src="https://img.shields.io/badge/mcp--use-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/awlevin/typesafe-computer-use"><img alt="typesafe-computer-use · 1 merged PR" src="https://img.shields.io/badge/typesafe--computer--use-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/agno-agi/agno"><img alt="agno · 1 merged PR" src="https://img.shields.io/badge/agno-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/joblib/joblib"><img alt="joblib · 1 merged PR" src="https://img.shields.io/badge/joblib-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/mlc-ai/xgrammar"><img alt="xgrammar · 1 merged PR" src="https://img.shields.io/badge/xgrammar-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/saltstack/salt"><img alt="salt · 1 merged PR" src="https://img.shields.io/badge/salt-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/nolimits4web/swiper"><img alt="swiper · 1 merged PR" src="https://img.shields.io/badge/swiper-1_merged-181717?logo=github&logoColor=white"></a>
+</p>
 
-**react-window**
-
-When the content above a virtual list disappeared, the list could miss its next update. I fixed that transition. [Merged change](https://github.com/bvaughn/react-window/pull/935)
-
-**react-spring** · Default props and handlers returned by a useTransition props function now apply like the same props in object form. The function is resolved once per render and its result is reused for defaults, keys and transition phases. [Merged change](https://github.com/pmndrs/react-spring/pull/2660)
-
-**MobX** · Signal cancellation during the first synchronous reaction run now stops the reaction instead of leaving it subscribed. A promised when also rejects if its initial predicate aborts the signal. [Merged change](https://github.com/mobxjs/mobx/pull/4787)
+[See my merged PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3Acharan-rathore+is%3Amerged+-user%3Acharan-rathore) · external repos only, collaborative projects excluded
 
 **[hermes-agent](https://github.com/NousResearch/hermes-agent)** · the agent that grows with you
 
@@ -28,7 +87,8 @@ I made Gemini VALIDATED mode filter declarations down to the allowed list on tra
 
 I made a required tool choice that filters down to nothing callable fail with a clear 400, instead of a silent plain-text 200 the caller never asked for. [merged in yetone/magpie#169 →](https://github.com/yetone/magpie/pull/169) · Sep 2026
 
-
+<details>
+<summary><b>every merged fix, in words</b> · the other 62 repos, plus the full magpie history</summary>
 
 **[rea](https://github.com/morluto/rea)** · reverse engineer anything with agents, from app behavior down to native binaries
 
@@ -112,9 +172,13 @@ I kept grapheme clusters together when `Text` wraps or truncates, so supported r
 
 I made `Text` retain the last fitting prefix during `maxLines` truncation, so a fitting prefix plus an ellipsis no longer falls back to the original overflowing text when the search reaches its final candidate. [merged in recharts/recharts#8153 →](https://github.com/recharts/recharts/pull/8153) · Nov 2026
 
-**[react-native-web](https://github.com/necolas/react-native-web)** · Cross-platform React UI packages
+**[react-native-web](https://github.com/react/react-native-web)** · Cross-platform React UI packages
 
 I fixed two guards in `StyleSheet/preprocess` that used the comma operator, so `options.shadow` and `options.textShadow` were evaluated and thrown away: the `shadow*` to `boxShadow` and `textShadow*` conversions now stay off when the caller asked for no shadow. [merged in necolas/react-native-web#2915 →](https://github.com/necolas/react-native-web/pull/2915) · Oct 2026
+
+**[react-native](https://github.com/react/react-native)** · Cross-platform React UI framework
+
+I made ScrollView run the cleanup function a React 19 callback ref returns, instead of calling the callback with null on unmount or ref replacement. Object refs still clear on detach, and a callback that returns no cleanup keeps the legacy null call. [merged in react/react-native#60139 →](https://github.com/react/react-native/pull/60139) · Dec 2026
 
 **[kit](https://github.com/sveltejs/kit)** · Svelte's framework for building web apps
 
@@ -135,6 +199,12 @@ I fixed rotation-invariant gesture matching treating every gesture as unrotated:
 I fixed a released `Recorder` still receiving keyboard input and staying retained by the window: `release()` tried to unbind the underlying methods instead of the partial callbacks bound at init, and skipped the keyboard event entirely. It now unbinds the exact mapping from bind time, and releasing twice stays safe. [merged in kivy/kivy#9424 →](https://github.com/kivy/kivy/pull/9424) · Oct 2026
 
 I stopped a per-entry cache timeout from leaking onto every entry stored after it in the same category: `Cache._purge_by_timeout` seeded the timeout once per category and let any entry's own timeout overwrite it for the rest of the sweep, so an entry with `timeout=10` expired later entries that never asked for one. The effective timeout now resets per entry. [merged in kivy/kivy#9433 →](https://github.com/kivy/kivy/pull/9433) · Oct 2026
+
+I fixed two delayed touch ups that ran in window coordinates and then hit-tested in a widget's own coordinates, so a held tap inside an offset Carousel or DragBehavior no longer loses the touch when the Clock delivers it late. [merged in kivy/kivy#9651 →](https://github.com/kivy/kivy/pull/9651) · Dec 2026
+
+I covered the Carousel release path the same way as the scroll timeout: a tap on a grabbed slide is replayed from the Clock after the parents put the touch back in window coordinates, so the lifted position is saved in the parent's coordinates on touch down and every coordinate is restored before the delayed release is dispatched. [merged in kivy/kivy#9414 →](https://github.com/kivy/kivy/pull/9414) · Dec 2026
+
+I kept each RecycleView index on the same widget when the layout is recomputed: scrolling and then resizing could move a visible row's widget to another data index and carry its view-local state with it. Real data changes still invalidate views and refresh their values. [merged in kivy/kivy#9412 →](https://github.com/kivy/kivy/pull/9412) · Dec 2026
 
 I made `circumcircle` raise a descriptive `ValueError` for collinear or coincident points instead of crashing with a bare `ZeroDivisionError`, so callers can tell degenerate input apart from an internal arithmetic bug, and `minimum_bounding_circle` propagates the same error for all-collinear sets. [merged in kivy/kivy#9434 →](https://github.com/kivy/kivy/pull/9434) · Oct 2026
 
@@ -220,6 +290,8 @@ I fixed the Vercel preset ignoring a `redirect: false` rule without headers, so 
 
 **[kedro](https://github.com/kedro-org/kedro)** · a toolbox for production-ready data science
 
+I moved dev tools in newly generated projects from a `[dev]` extra to a PEP 735 dependency group, installed with `uv sync` or `pip install . --group dev`, and migrate an older starter's extra into the group at project creation. [merged in kedro-org/kedro#5815 →](https://github.com/kedro-org/kedro/pull/5815) · Nov 2026
+
 I fixed unnamed pipeline nodes built from callable objects failing with AttributeError, so a callable without `__name__` now gets its class name, including under `functools.partial`. [merged in kedro-org/kedro#5797 →](https://github.com/kedro-org/kedro/pull/5797) · Oct 2026
 
 I made generator nodes wrapped in `functools.wraps` stream chunk by chunk again, by unwrapping the callable before the runner's generator check, so a decorated generator saves each chunk instead of the generator object once. [merged in kedro-org/kedro#5798 →](https://github.com/kedro-org/kedro/pull/5798) · Oct 2026
@@ -284,21 +356,21 @@ I made the telemetry scrubber distinguish MySQL's `-P` port flag from its `-p` p
 
 I made `cpu_count()` read cgroup v2 CPU limits, so the default model-server worker count respects the container quota instead of falling back to the node CPU count. [merged in kserve/kserve#6347 →](https://github.com/kserve/kserve/pull/6347) · Oct 2026
 
-**[openmuse](https://github.com/CopilotKit/openmuse)** · a personal agent with a browser, terminal, files, and work that keeps going
+**[openfuse](https://github.com/CopilotKit/openfuse)** · a personal agent with a browser, terminal, files, and work that keeps going
 
-I made a price watch recognize amounts written with a space after the dollar sign, so `$ 9.99` trips the same threshold as `$9.99`. [merged in CopilotKit/openmuse#126 →](https://github.com/CopilotKit/openmuse/pull/126) · Oct 2026
+I made a price watch recognize amounts written with a space after the dollar sign, so `$ 9.99` trips the same threshold as `$9.99`. [merged in CopilotKit/openfuse#126 →](https://github.com/CopilotKit/openfuse/pull/126) · Oct 2026
 
-I made file-producing task retries idempotent, so a retry after a lost checkpoint recovers the original file instead of writing a duplicate under a new ID. [merged in CopilotKit/openmuse#45 →](https://github.com/CopilotKit/openmuse/pull/45) · Oct 2026
+I made file-producing task retries idempotent, so a retry after a lost checkpoint recovers the original file instead of writing a duplicate under a new ID. [merged in CopilotKit/openfuse#45 →](https://github.com/CopilotKit/openfuse/pull/45) · Oct 2026
 
-I made a pasted transaction CSV that starts with a byte order mark parse instead of failing with "Invalid quoted CSV field", by dropping the mark before parsing. [merged in CopilotKit/openmuse#146 →](https://github.com/CopilotKit/openmuse/pull/146) · Oct 2026
+I made a pasted transaction CSV that starts with a byte order mark parse instead of failing with "Invalid quoted CSV field", by dropping the mark before parsing. [merged in CopilotKit/openfuse#146 →](https://github.com/CopilotKit/openfuse/pull/146) · Oct 2026
 
-I fixed a race where the server and worker starting together on a fresh data directory could crash on the session-signing key; the key is now published with an atomic hard link and the loser reads the winner's. [merged in CopilotKit/openmuse#125 →](https://github.com/CopilotKit/openmuse/pull/125) · Oct 2026
+I fixed a race where the server and worker starting together on a fresh data directory could crash on the session-signing key; the key is now published with an atomic hard link and the loser reads the winner's. [merged in CopilotKit/openfuse#125 →](https://github.com/CopilotKit/openfuse/pull/125) · Oct 2026
 
-I stopped one bad attachment filename with an unpaired surrogate from breaking the whole Gmail inbox listing and from failing sends, by replacing the bad character before encoding. [merged in CopilotKit/openmuse#121 →](https://github.com/CopilotKit/openmuse/pull/121) · Oct 2026
+I stopped one bad attachment filename with an unpaired surrogate from breaking the whole Gmail inbox listing and from failing sends, by replacing the bad character before encoding. [merged in CopilotKit/openfuse#121 →](https://github.com/CopilotKit/openfuse/pull/121) · Oct 2026
 
-I made the spending analysis reject a CSV with a repeated `date`, `description`, `amount` or `category` header, so it no longer silently reports one of two conflicting amounts. [merged in CopilotKit/openmuse#114 →](https://github.com/CopilotKit/openmuse/pull/114) · Oct 2026
+I made the spending analysis reject a CSV with a repeated `date`, `description`, `amount` or `category` header, so it no longer silently reports one of two conflicting amounts. [merged in CopilotKit/openfuse#114 →](https://github.com/CopilotKit/openfuse/pull/114) · Oct 2026
 
-I stopped a numeric character reference to a surrogate code point (like `&#xD800;`) in an email snippet from throwing in `String.fromCodePoint` and failing the whole mail list; the reference now stays literal instead. [merged in CopilotKit/openmuse#183 →](https://github.com/CopilotKit/openmuse/pull/183) · Oct 2026
+I stopped a numeric character reference to a surrogate code point (like `&#xD800;`) in an email snippet from throwing in `String.fromCodePoint` and failing the whole mail list; the reference now stays literal instead. [merged in CopilotKit/openfuse#183 →](https://github.com/CopilotKit/openfuse/pull/183) · Oct 2026
 
 **[OpenDots](https://github.com/CopilotKit/OpenDots)** · your always-on AI coworkers that move between text, calls, and Slack
 
@@ -342,6 +414,8 @@ I fixed CalDAV pushes to Radicale failing with a 412 and the task getting stuck 
 
 **[urwid](https://github.com/urwid/urwid)** · console user interface library for Python
 
+I made `BarGraph` and `GraphVScale` invalidate their cached canvas when segment attributes or the scale change after a render, so re-rendering at the same size no longer shows the stale graph. [merged in urwid/urwid#1775 →](https://github.com/urwid/urwid/pull/1775) · Dec 2026
+
 I stopped `ListBox` from rendering the same items repeatedly when a short list sits on a wrapping walker, by tracking visited positions so each fill pass stops at one it has already seen. [merged in urwid/urwid#1381 →](https://github.com/urwid/urwid/pull/1381) · Oct 2026
 
 I made alarm callbacks from `set_alarm_in` and `set_alarm_at` safe to raise, so a mis-shaped or throwing callback gets logged with its traceback and the main loop keeps running instead of tearing down the whole app. [merged in urwid/urwid#1418 →](https://github.com/urwid/urwid/pull/1418) · Oct 2026
@@ -376,6 +450,8 @@ I made `check_circular` catch cycles that run through a custom `for_json()` or `
 
 **[filesystem_spec](https://github.com/fsspec/filesystem_spec)** · a specification that python filesystems should adhere to
 
+I kept a Dask transaction's worker actor in place when its context is entered, so exiting the context commits or discards deferred files through the worker instead of failing on a plain deque. [merged in fsspec/filesystem_spec#2495 →](https://github.com/fsspec/filesystem_spec/pull/2495) · Nov 2026
+
 I made async HTTP streaming files reject position-changing seeks with a `ValueError` and report `seekable()` as false, so a seek can no longer look like it worked while returning bytes from the wrong offset. [merged in fsspec/filesystem_spec#2214 →](https://github.com/fsspec/filesystem_spec/pull/2214) · Oct 2026
 
 I made `DirFileSystem` report async support from the filesystem it wraps, so a directory view over a synchronous backend no longer claims `async_impl`. [merged in fsspec/filesystem_spec#2213 →](https://github.com/fsspec/filesystem_spec/pull/2213) · Oct 2026
@@ -398,7 +474,11 @@ I taught astroid to infer `values += (1, 2)` on a list, so augmented concatenati
 
 **[gcsfs](https://github.com/fsspec/gcsfs)** · Pythonic filesystem interface for Google Cloud Storage
 
+I kept a token cache with no entry for the requested project and access level from silently leaving the client unauthenticated: the cache connector now raises on a missing key, so credential discovery continues to the cloud metadata server or anonymous access, and explicit `token="cache"` reports the unmatched cache. [merged in fsspec/gcsfs#1136 →](https://github.com/fsspec/gcsfs/pull/1136) · Dec 2026
+
 I made size-integrity mismatches raise `ChecksumError` instead of relying on assertions, so `consistency="size"` still checks for corrupt transfers under `python -O`. [merged in fsspec/gcsfs#1107 →](https://github.com/fsspec/gcsfs/pull/1107) · Oct 2026
+
+I fixed the one bucket-only requester-pays call that takes a path a caller may have written as a URL: upstream trimmed trailing slashes but left the scheme in place, so `gs://bucket/` was interpolated into the request and the PATCH targeted a bucket that does not exist. The path is now stripped of its protocol first. [merged in fsspec/gcsfs#1286 →](https://github.com/fsspec/gcsfs/pull/1286) · Dec 2026
 
 **[pydantic-extra-types](https://github.com/pydantic/pydantic-extra-types)** · extra Pydantic types
 
@@ -427,6 +507,26 @@ I stopped `import click_repl` from crashing when stdin is unavailable (`sys.stdi
 **[models-web-app](https://github.com/kserve/models-web-app)** · KServe UI
 
 I stopped an old SSE watcher from delivering callbacks to reconnected clients or overwriting their replay snapshot, by checking watcher generations before recording and sending events. [merged in kserve/models-web-app#206 →](https://github.com/kserve/models-web-app/pull/206) · Oct 2026
+
+**[fastembed](https://github.com/qdrant/fastembed)** · fast, accurate, lightweight Python library for state of the art embeddings
+
+I reduced IF-SPLADE document pooling's peak memory by applying the attention mask in place, avoiding the large float64 temporary from multiplying token logits by an integer mask. [merged in qdrant/fastembed#893 →](https://github.com/qdrant/fastembed/pull/893) · Nov 2026
+
+**[chokidar](https://github.com/paulmillr/chokidar)** · minimal and efficient cross-platform file watching library
+
+I documented why a write made through a Linux hard link outside the watched directory can slip past native per-directory watching, and that the polling backend still catches it through the file's size and modification time. [merged in paulmillr/chokidar#1514 →](https://github.com/paulmillr/chokidar/pull/1514) · Nov 2026
+
+**[joblib](https://github.com/joblib/joblib)** · computing with Python functions
+
+I kept a failed `Parallel` call's prefetched batches from leaking into the next call on the same instance, by creating the batch queue when each call starts; six regression cases run on a real threading backend across list, ordered and unordered generator output, with and without a managed backend. [merged in joblib/joblib#1967 →](https://github.com/joblib/joblib/pull/1967) · Dec 2026
+
+**[xgrammar](https://github.com/mlc-ai/xgrammar)** · fast, flexible and portable structured generation
+
+I made numeric bounds on typeless JSON schemas actually constrain numbers: `{"minimum": 2}` accepted any value through the `Any` fallback, which now parses the bound with the existing number-range machinery while strings, arrays and other non-numbers stay allowed, and a contradictory range drops only the number alternative. [merged in mlc-ai/xgrammar#1101 →](https://github.com/mlc-ai/xgrammar/pull/1101) · Dec 2026
+
+**[salt](https://github.com/saltstack/salt)** · software to automate the management and configuration of infrastructure and applications at scale
+
+I bounded the master event-bus publish with a configurable `event_publish_timeout` (default 60s): a wedged stream write now raises `TimeoutError` to the caller instead of blocking the calling MWorker forever, on both the sync and async publish paths. [merged in saltstack/salt#70461 →](https://github.com/saltstack/salt/pull/70461) · Dec 2026
 
 <details>
 <summary><b>more magpie fixes</b> · the other twenty-four merged PRs</summary>
@@ -484,7 +584,35 @@ I made the sessions page limit count nonempty sessions only, so a newest empty s
 
 </details>
 
-## Work carried forward by maintainers
+</details>
+
+## more merged changes
+
+**Leaflet** · A throttled handler could call itself before the interval had elapsed. I fixed the reentrant path. [Merged change](https://github.com/Leaflet/Leaflet/pull/10614)
+
+**React Virtuoso** · When a virtual list switches scroll containers, an old resize measurement can arrive after the switch. I cancelled those stale measurements. [Merged change](https://github.com/petyosi/react-virtuoso/pull/1579)
+
+When the content above a virtual list disappeared, the list could miss its next update. I fixed that transition. [Merged change](https://github.com/bvaughn/react-window/pull/935)
+
+**react-spring** · Default props and handlers returned by a useTransition props function now apply like the same props in object form. The function is resolved once per render and its result is reused for defaults, keys and transition phases. [Merged change](https://github.com/pmndrs/react-spring/pull/2660)
+
+**MobX** · Signal cancellation during the first synchronous reaction run now stops the reaction instead of leaving it subscribed. A promised when also rejects if its initial predicate aborts the signal. [Merged change](https://github.com/mobxjs/mobx/pull/4787)
+
+I made a price watch recognize amounts written with a space after the dollar sign, so `$ 9.99` trips the same threshold as `$9.99`. [merged in CopilotKit/openmuse#126 →](https://github.com/CopilotKit/openmuse/pull/126) · Oct 2026
+
+I made file-producing task retries idempotent, so a retry after a lost checkpoint recovers the original file instead of writing a duplicate under a new ID. [merged in CopilotKit/openmuse#45 →](https://github.com/CopilotKit/openmuse/pull/45) · Oct 2026
+
+I made a pasted transaction CSV that starts with a byte order mark parse instead of failing with "Invalid quoted CSV field", by dropping the mark before parsing. [merged in CopilotKit/openmuse#146 →](https://github.com/CopilotKit/openmuse/pull/146) · Oct 2026
+
+I fixed a race where the server and worker starting together on a fresh data directory could crash on the session-signing key; the key is now published with an atomic hard link and the loser reads the winner's. [merged in CopilotKit/openmuse#125 →](https://github.com/CopilotKit/openmuse/pull/125) · Oct 2026
+
+I stopped one bad attachment filename with an unpaired surrogate from breaking the whole Gmail inbox listing and from failing sends, by replacing the bad character before encoding. [merged in CopilotKit/openmuse#121 →](https://github.com/CopilotKit/openmuse/pull/121) · Oct 2026
+
+I made the spending analysis reject a CSV with a repeated `date`, `description`, `amount` or `category` header, so it no longer silently reports one of two conflicting amounts. [merged in CopilotKit/openmuse#114 →](https://github.com/CopilotKit/openmuse/pull/114) · Oct 2026
+
+I stopped a numeric character reference to a surrogate code point (like `&#xD800;`) in an email snippet from throwing in `String.fromCodePoint` and failing the whole mail list; the reference now stays literal instead. [merged in CopilotKit/openmuse#183 →](https://github.com/CopilotKit/openmuse/pull/183) · Oct 2026
+
+## the scenic route to main
 
 I stopped Hermes compression from copying long user messages into summaries; the maintainer carried my fix into the merged PR, with credit in its history. [merged via NousResearch/hermes-agent#124966 →](https://github.com/NousResearch/hermes-agent/pull/124966) · Sep 2026
 
@@ -495,3 +623,7 @@ I made unanswered user text survive the next turn's persist override; after my P
 I kept clarify and connection cards open for /btw side tasks; the maintainer's expanded take (/bg too, plus an attachment guard) carried two of my commits to main and co-credited me on his. [merged via NousResearch/hermes-agent#127051 →](https://github.com/NousResearch/hermes-agent/pull/127051) · Sep 2026
 
 I made scaffold generation read the vendored AIP specs instead of the sibling checkout; another contributor's PR carried the approach to main, crediting it in the description. [merged via agentproto/ts#1622 →](https://github.com/agentproto/ts/pull/1622) · Sep 2026
+
+I made a dependency-evicted plugin leave `plugins.enabled` with a note on how to re-enable it, kept alias discovery from swallowing errors other than import and IO failures, and had eviction scan the plugin tree once rather than once per evicted plugin; the maintainer carried my three commits into his own update-disabled-plugins PR. [landed via NousResearch/hermes-agent#144257 →](https://github.com/NousResearch/hermes-agent/pull/144257) · Oct 2026
+
+I made markdown table rows split only on unescaped pipes outside matched inline-code spans, so a pipe inside backticks or behind a backslash stays in its cell instead of starting a new column; the maintainer carried the commit into his Telegram formatting PR. [landed via NousResearch/hermes-agent#150997 →](https://github.com/NousResearch/hermes-agent/pull/150997) · Nov 2026
