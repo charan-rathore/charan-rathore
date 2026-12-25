@@ -1,4 +1,7 @@
 # Charan Rathore
+> I contribute to **cloud-native ML serving** in KServe. I test what happens when a model gets the wrong inputs or a container has less CPU than its host. I'm working toward co-mentoring through LFX Mentorship.
+>
+> [Two KServe reviews and a first exercise for contributors](MENTORING.md)
 
 **Agentic system architecture & system design**
 
