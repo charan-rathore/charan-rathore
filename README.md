@@ -9,7 +9,7 @@ I'm interested in the machinery around the model: how agents get context, choose
 
 My work spans source-linked memory and retrieval projects, plus merged fixes in agent runtimes and model gateways. I care about the failure modes: a retry that duplicates an artifact, an approval that runs twice, or a tool restriction lost between providers.
 
-**My focus:** context → tools → execution → recovery → evaluation.
+**My focus:** AI systems, inference, retrieval and evals. Context → tools → execution → recovery → evaluation, measured where agents quietly break.
 
 I work as an Analyst at MiQ across MENA markets. This is the systems work I build and contribute to outside that role.
 
@@ -53,6 +53,7 @@ These are different parts of the problem, not one finished autonomous-agent plat
 | Approval and execution identity | Bound an approved action to one call ID, rejecting reuse under a fresh ID in [OpenDots #137](https://github.com/CopilotKit/OpenDots/pull/137). |
 | Checkpoints and retries | Made file-producing retries recover the original artifact after a lost checkpoint in [openfuse #45](https://github.com/CopilotKit/openfuse/pull/45). |
 | Agent network boundaries | Closed a NAT64-address gap in the cloud-metadata deny check in [OpenBot #745](https://github.com/CopilotKit/OpenBot/pull/745). |
+| Kubernetes watch and log streaming | Stopped line splitting copying the rest of the buffer on every line, so an 8 MB pod log arriving in one segment went from 23.13 s to 0.03 s in [kubernetes-client/python #2919](https://github.com/kubernetes-client/python/pull/2919). |
 
 These are scoped fixes in existing systems, not claims that I designed the frameworks. The full ledger below also includes general library and UI work.
 
@@ -60,16 +61,16 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 63 repos · 217 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 65 repos · 223 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/OpenDots"><img alt="OpenDots · 15 merged PRs" src="https://img.shields.io/badge/OpenDots-15_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/react-hook-form/react-hook-form"><img alt="react-hook-form · 14 merged PRs" src="https://img.shields.io/badge/react--hook--form-14_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/urwid/urwid"><img alt="urwid · 17 merged PRs" src="https://img.shields.io/badge/urwid-17_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/urwid/urwid"><img alt="urwid · 18 merged PRs" src="https://img.shields.io/badge/urwid-18_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/scalar/scalar"><img alt="scalar · 12 merged PRs" src="https://img.shields.io/badge/scalar-12_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/recharts/recharts"><img alt="recharts · 11 merged PRs" src="https://img.shields.io/badge/recharts-11_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/kivy/kivy"><img alt="kivy · 12 merged PRs" src="https://img.shields.io/badge/kivy-12_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kivy/kivy"><img alt="kivy · 14 merged PRs" src="https://img.shields.io/badge/kivy-14_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/OpenBot"><img alt="OpenBot · 7 merged PRs" src="https://img.shields.io/badge/OpenBot-7_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/openfuse"><img alt="openfuse · 7 merged PRs" src="https://img.shields.io/badge/openfuse-7_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/rjsf-team/react-jsonschema-form"><img alt="react-jsonschema-form · 6 merged PRs" src="https://img.shields.io/badge/react--jsonschema--form-6_merged-181717?logo=github&logoColor=white"></a>
@@ -115,7 +116,6 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/cookiecutter/cookiecutter-django"><img alt="cookiecutter-django · 1 merged PR" src="https://img.shields.io/badge/cookiecutter--django-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/storytold/wordcraft"><img alt="wordcraft · 1 merged PR" src="https://img.shields.io/badge/wordcraft-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/genspark-ai/genoffice"><img alt="genoffice · 1 merged PR" src="https://img.shields.io/badge/genoffice-1_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/Droid-Deck/DroidDeck"><img alt="DroidDeck · 1 merged PR" src="https://img.shields.io/badge/DroidDeck-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/Leaflet/Leaflet"><img alt="Leaflet · 1 merged PR" src="https://img.shields.io/badge/Leaflet-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/Aseel012/kavynui"><img alt="kavynui · 1 merged PR" src="https://img.shields.io/badge/kavynui-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/chrisvel/tududi"><img alt="tududi · 1 merged PR" src="https://img.shields.io/badge/tududi-1_merged-181717?logo=github&logoColor=white"></a>
@@ -127,6 +127,9 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/mlc-ai/xgrammar"><img alt="xgrammar · 1 merged PR" src="https://img.shields.io/badge/xgrammar-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/saltstack/salt"><img alt="salt · 1 merged PR" src="https://img.shields.io/badge/salt-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/nolimits4web/swiper"><img alt="swiper · 1 merged PR" src="https://img.shields.io/badge/swiper-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kubernetes-client/python"><img alt="kubernetes-client/python · 2 merged PRs" src="https://img.shields.io/badge/kubernetes--client%2Fpython-2_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/OWASP/DockSec"><img alt="DockSec · 1 merged PR" src="https://img.shields.io/badge/DockSec-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/brekkylab/backlot"><img alt="backlot · 1 merged PR" src="https://img.shields.io/badge/backlot-1_merged-181717?logo=github&logoColor=white"></a>
 </p>
 
 [See my merged PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3Acharan-rathore+is%3Amerged+-user%3Acharan-rathore) · external repos only, collaborative projects excluded
@@ -146,7 +149,31 @@ I made Gemini VALIDATED mode filter declarations down to the allowed list on tra
 I made a required tool choice that filters down to nothing callable fail with a clear 400, instead of a silent plain-text 200 the caller never asked for. [merged in yetone/magpie#169 →](https://github.com/yetone/magpie/pull/169) · Sep 2026
 
 <details>
-<summary><b>every merged fix, in words</b> · the other 62 repos, plus the full magpie history</summary>
+<summary><b>every merged fix, in words</b> · the other 64 repos, plus the full magpie history</summary>
+
+**[kivy](https://github.com/kivy/kivy)** · cross-platform Python framework for multitouch applications
+
+I fixed compound selection ignoring a numpad digit after the first press: the key was stored as `5` when pressed but looked up as `numpad5` when released, so it stayed marked as held down. Keys are now stored under the name they are released with, and holding one still types it only once. [merged in kivy/kivy#9778 →](https://github.com/kivy/kivy/pull/9778) · Dec 2026
+
+I stopped an animation handler that cancels the animation on another widget from crashing the update with a `KeyError`, and the same fix covers cancelling a later property from an earlier handler. Widgets and properties that are gone by their turn are skipped. [merged in kivy/kivy#9761 →](https://github.com/kivy/kivy/pull/9761) · Dec 2026
+
+**[backlot](https://github.com/brekkylab/backlot)** · a local-first Notion-compatible API for agents
+
+I made every Notion route that takes an id in its path read it the way the real API does: a non-uuid is the 400 that names the path member, case is echoed as sent instead of folded, and an id of the wrong kind is refused by name. [merged in brekkylab/backlot#2141 →](https://github.com/brekkylab/backlot/pull/2141) · Dec 2026
+
+**[urwid](https://github.com/urwid/urwid)** · console user interface library for Python
+
+I made a clipped `Pile`, `Overlay` or `Frame` report the cursor the canvas actually draws, instead of a row that was cut off, so a tall focus widget in a `BoxAdapter` no longer raises `ListBoxError`. [merged in urwid/urwid#1936 →](https://github.com/urwid/urwid/pull/1936) · Dec 2026
+
+**[kubernetes-client/python](https://github.com/kubernetes-client/python)** · official Python client library for Kubernetes
+
+I stopped watch and pod-log line splitting from copying the rest of the buffer on every line, which made the cost grow with the square of the segment size. An 8 MB log arriving in one segment went from 23.13 s to 0.03 s, with the same lines coming out. [merged in kubernetes-client/python#2919 →](https://github.com/kubernetes-client/python/pull/2919) · Dec 2026
+
+I made both the sync and asyncio clients keep the `current-context` from the first KUBECONFIG file that sets one, matching kubectl's merge rules, instead of letting the last file win or an empty value clear a good context. [merged in kubernetes-client/python#2904 →](https://github.com/kubernetes-client/python/pull/2904) · Dec 2026
+
+**[DockSec](https://github.com/OWASP/DockSec)** · AI-powered Docker security scanner, an OWASP Lab project
+
+I stopped the remediation plan guessing the package manager from words anywhere in the image name, so an Alpine image called `payment-adapter` no longer gets `apt-get` commands because "adapter" contains "apt"; the OS family Trivy detects now decides, and unknown systems say "upgrade X to Y" instead of guessing. [merged in OWASP/DockSec#412 →](https://github.com/OWASP/DockSec/pull/412) · Dec 2026
 
 **[rea](https://github.com/morluto/rea)** · reverse engineer anything with agents, from app behavior down to native binaries
 
@@ -331,10 +358,6 @@ I made `Export as PDF` and `Export as PNG` ask where to save when they run witho
 I made all five `semantica temporal` subcommands work again on v0.7.0, remapping each one from engine methods that no longer exist onto the APIs that do, with a smoke test per subcommand. [merged in semantica-agi/semantica#1987 →](https://github.com/semantica-agi/semantica/pull/1987) · Oct 2026
 
 I made `kg find-path` resolve numeric CLI arguments to integer-keyed graph nodes, while keeping string IDs and name lookup intact. Ambiguous matches now list integer IDs without crashing, and digit strings that cannot be converted fall back to normal lookup. [merged in semantica-agi/semantica#2186 →](https://github.com/semantica-agi/semantica/pull/2186) · Nov 2026
-
-**[DroidDeck](https://github.com/Droid-Deck/DroidDeck)** · DroidDeck brings the SteamOS experience to Android
-
-I stopped Unreal Engine games from being listed as `BootstrapPackagedGame`, the junk product name their bootstrap launcher ships in its version info, which also left the Steam store search finding nothing; the real game name is used instead. [merged in Droid-Deck/DroidDeck#1020 →](https://github.com/Droid-Deck/DroidDeck/pull/1020) · Oct 2026
 
 **[kornia](https://github.com/kornia/kornia)** · geometric computer vision library for spatial AI
 
