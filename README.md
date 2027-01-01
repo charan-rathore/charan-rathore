@@ -61,7 +61,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 66 repos · 224 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 66 repos · 225 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -127,7 +127,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/mlc-ai/xgrammar"><img alt="xgrammar · 1 merged PR" src="https://img.shields.io/badge/xgrammar-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/saltstack/salt"><img alt="salt · 1 merged PR" src="https://img.shields.io/badge/salt-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/nolimits4web/swiper"><img alt="swiper · 1 merged PR" src="https://img.shields.io/badge/swiper-1_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/kubernetes-client/python"><img alt="kubernetes-client/python · 2 merged PRs" src="https://img.shields.io/badge/kubernetes--client%2Fpython-2_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kubernetes-client/python"><img alt="kubernetes-client/python · 3 merged PRs" src="https://img.shields.io/badge/kubernetes--client%2Fpython-3_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/OWASP/DockSec"><img alt="DockSec · 1 merged PR" src="https://img.shields.io/badge/DockSec-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/brekkylab/backlot"><img alt="backlot · 1 merged PR" src="https://img.shields.io/badge/backlot-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/traceopt-ai/traceml"><img alt="traceml · 1 merged PR" src="https://img.shields.io/badge/traceml-1_merged-181717?logo=github&logoColor=white"></a>
@@ -171,6 +171,8 @@ I made every Notion route that takes an id in its path read it the way the real 
 I made a clipped `Pile`, `Overlay` or `Frame` report the cursor the canvas actually draws, instead of a row that was cut off, so a tall focus widget in a `BoxAdapter` no longer raises `ListBoxError`. [merged in urwid/urwid#1936 →](https://github.com/urwid/urwid/pull/1936) · Dec 2026
 
 **[kubernetes-client/python](https://github.com/kubernetes-client/python)** · official Python client library for Kubernetes
+
+I stopped `websocket_call` rebuilding the captured pod-exec output character by character before returning it, so the text or bytes from `read_all()` now pass straight to the response. Peak memory for 8 MiB of ASCII output fell from 80 MiB to 26 MiB in local socket-pair runs, with binary output unchanged. [merged in kubernetes-client/python#2949 →](https://github.com/kubernetes-client/python/pull/2949) · Dec 2026
 
 I stopped watch and pod-log line splitting from copying the rest of the buffer on every line, which made the cost grow with the square of the segment size. An 8 MB log arriving in one segment went from 23.13 s to 0.03 s, with the same lines coming out. [merged in kubernetes-client/python#2919 →](https://github.com/kubernetes-client/python/pull/2919) · Dec 2026
 
