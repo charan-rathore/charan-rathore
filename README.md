@@ -61,7 +61,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
 
 ## open source contributions
 
-*if it isn't merged, it isn't here. 66 repos · 225 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
+*if it isn't merged, it isn't here. 67 repos · 227 merged PRs, plus 12 of my commits carried to main inside six maintainers' PRs. badges up top; every fix in words folded below.*
 
 <p>
   <a href="https://github.com/yetone/magpie"><img alt="magpie · 27 merged PRs" src="https://img.shields.io/badge/magpie-27_merged-181717?logo=github&logoColor=white"></a>
@@ -70,7 +70,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/urwid/urwid"><img alt="urwid · 18 merged PRs" src="https://img.shields.io/badge/urwid-18_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/scalar/scalar"><img alt="scalar · 12 merged PRs" src="https://img.shields.io/badge/scalar-12_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/recharts/recharts"><img alt="recharts · 11 merged PRs" src="https://img.shields.io/badge/recharts-11_merged-181717?logo=github&logoColor=white"></a>
-  <a href="https://github.com/kivy/kivy"><img alt="kivy · 14 merged PRs" src="https://img.shields.io/badge/kivy-14_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/kivy/kivy"><img alt="kivy · 15 merged PRs" src="https://img.shields.io/badge/kivy-15_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/OpenBot"><img alt="OpenBot · 7 merged PRs" src="https://img.shields.io/badge/OpenBot-7_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/CopilotKit/openfuse"><img alt="openfuse · 7 merged PRs" src="https://img.shields.io/badge/openfuse-7_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/rjsf-team/react-jsonschema-form"><img alt="react-jsonschema-form · 6 merged PRs" src="https://img.shields.io/badge/react--jsonschema--form-6_merged-181717?logo=github&logoColor=white"></a>
@@ -131,6 +131,7 @@ These are scoped fixes in existing systems, not claims that I designed the frame
   <a href="https://github.com/OWASP/DockSec"><img alt="DockSec · 1 merged PR" src="https://img.shields.io/badge/DockSec-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/brekkylab/backlot"><img alt="backlot · 1 merged PR" src="https://img.shields.io/badge/backlot-1_merged-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/traceopt-ai/traceml"><img alt="traceml · 1 merged PR" src="https://img.shields.io/badge/traceml-1_merged-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/modelpack/modctl"><img alt="modctl · 1 merged PR" src="https://img.shields.io/badge/modctl-1_merged-181717?logo=github&logoColor=white"></a>
 </p>
 
 [See my merged PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3Acharan-rathore+is%3Amerged+-user%3Acharan-rathore) · external repos only, collaborative projects excluded
@@ -150,13 +151,19 @@ I made Gemini VALIDATED mode filter declarations down to the allowed list on tra
 I made a required tool choice that filters down to nothing callable fail with a clear 400, instead of a silent plain-text 200 the caller never asked for. [merged in yetone/magpie#169 →](https://github.com/yetone/magpie/pull/169) · Sep 2026
 
 <details>
-<summary><b>every merged fix, in words</b> · the other 65 repos, plus the full magpie history</summary>
+<summary><b>every merged fix, in words</b> · the other 66 repos, plus the full magpie history</summary>
+
+**[modctl](https://github.com/modelpack/modctl)** · command-line tools for managing OCI model artifacts, bundled based on the Model Spec
+
+I made `attach` and `upload` recognise a JSON config whose file name says nothing: a file named `params` holding `{"hidden_size": 768}` was filed as code by size and never read as a config. When the name does not identify the file, a complete JSON object or array now counts as a config, while a known extension stays authoritative and the read is capped at 8 MiB. [merged in modelpack/modctl#735 →](https://github.com/modelpack/modctl/pull/735) · Jan 2027
 
 **[traceml](https://github.com/traceopt-ai/traceml)** · performance monitoring and diagnostics for PyTorch training
 
 I stopped the dataloader timer from timing fetches made with grad disabled, so an inference loop under `torch.inference_mode()` or `torch.no_grad()` no longer leaves fetch events that land in the next training step's Input Wait. A fetch before `trace_step()` is still timed, and an explicit timing scope still decides for itself. [merged in traceopt-ai/traceml#779 →](https://github.com/traceopt-ai/traceml/pull/779) · Dec 2026
 
 **[kivy](https://github.com/kivy/kivy)** · cross-platform Python framework for multitouch applications
+
+I fixed `FileChooserListView` leaving the previous folder's files on screen when the new folder is empty and is also the root, so there is no `../` entry to trigger a relayout. The view now asks for a layout after clearing, the way the icon view already did. [merged in kivy/kivy#9818 →](https://github.com/kivy/kivy/pull/9818) · Jan 2027
 
 I fixed compound selection ignoring a numpad digit after the first press: the key was stored as `5` when pressed but looked up as `numpad5` when released, so it stayed marked as held down. Keys are now stored under the name they are released with, and holding one still types it only once. [merged in kivy/kivy#9778 →](https://github.com/kivy/kivy/pull/9778) · Dec 2026
 
